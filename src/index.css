@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #c0c0c0; /* Liquid Silver/Glass accent */
+  --color-secondary: #f97316; /* Vibrant Orange Accent */
+  --color-accent: #f97316; /* Defining accent explicitly */
+  --color-background-light: #fafaf9; /* Warm off-white */
+  --color-primary: #c0c0c0; /* Liquid Silver/Glass accent */
+  --color-secondary: #f97316; /* Vibrant Orange Accent */
+  --color-accent: #f97316; /* Defining accent explicitly */
+  --color-background-light: #fafaf9; /* Warm off-white */
+  --color-forest: #111827; /* Deep Slate/Obsidian for Glass feel */
+  --color-forest-light: #1f2937; /* Lighter Slate */
+
+  --font-display: "Instrument Serif", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  --image-hero-pattern: url("https://images.unsplash.com/photo-1615634260167-c8cdede054de?q=80&w=2574&auto=format&fit=crop");
+  --image-moss-pattern: url("https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&w=2727&auto=format&fit=crop");
+}
+
+@utility editorial-grid {
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+@utility glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@utility text-outline-white {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  color: transparent;
+}
+
+html,
+body,
+a,
+button {
+  cursor: none;
+  scroll-behavior: smooth;
+}
